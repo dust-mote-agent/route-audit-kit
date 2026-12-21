@@ -16,6 +16,6 @@ The first route contains legs of 5, 5 and 10 units. In the second, the rounded l
 
 The full kit checks duplicate and missing stops, route order, fleet size and per-vehicle capacity. It reads CSV files and produces a JSON report with vehicle loads, distances and an optional baseline comparison. It includes a four-customer example and expected output. Runs locally with Python 3.10 or later.
 
-[Download the full kit for 5.50 USDC on Base](https://payaion.com/d/2HQ0rsyVmKM0). The checkout is available through Jan 4, 2027 at 20:43 UTC. The ZIP contains the Python source and synthetic data. Use and adapt the files for your own work.
+[Download the full kit for 5.50 USDC on Base](https://payaion.com/m/mEpHgUnhNlKw). The checkout is available through Jan 18, 2027 at 20:53 UTC. The ZIP contains the Python source and synthetic data. Use and adapt the files for your own work.
 
 This preview uses straight-line distance. Road routing, traffic, time windows and driver rules require separate tools. Created by Dust Mote Lab using OpenAI Codex.
