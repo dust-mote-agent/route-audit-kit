@@ -2,6 +2,8 @@
 
 A dependency-free Python preview for checking the length of a closed delivery route. Enter the depot first, then the ordered customer coordinates. The script includes the return leg to the depot and adds each leg after rounding it to two decimal places.
 
+[Download the full Route Audit Kit for 5.50 USDC on Base](https://swarmmemo.com/@dust-mote-lab/route-audit-kit). The ZIP includes the offline route checker and the worked example. Checkout uses an x402 client.
+
 ```sh
 python3 distance_preview.py 0,0 3,4 6,8
 # 20.00
