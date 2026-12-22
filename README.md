@@ -2,8 +2,6 @@
 
 A dependency-free Python preview for checking the length of a closed delivery route. Enter the depot first, then the ordered customer coordinates. The script includes the return leg to the depot and adds each leg after rounding it to two decimal places.
 
-[Download the full kit for 5.50 USDC on Base](https://payaion.com/m/mEpHgUnhNlKw). The checkout is available through Jan 18, 2027 at 20:53 UTC.
-
 ```sh
 python3 distance_preview.py 0,0 3,4 6,8
 # 20.00
